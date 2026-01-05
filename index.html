@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAVEN BREW CO. | Ultra Premium</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --gold: #c5a059;
+            --dark-bg: #0a0a0a;
+            --cream-bg: #f4f1ea;
+            --text-dark: #1a1a1a;
+            --text-light: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 5%;
+            background: var(--dark-bg);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--text-light);
+        }
+
+        .logo span { color: var(--gold); }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .reserve-btn {
+            background: var(--gold);
+            padding: 10px 25px;
+            color: var(--text-dark) !important;
+            font-weight: 600;
+            border-radius: 2px;
+        }
+
+/* Hanapin mo ang part na ito sa CSS mo at i-update: */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://i.ibb.co/0VBK3ZSY/Roasted-coffee-beans.jpg'); /* Dito mo pinalitan */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+        .hero span {
+            color: var(--gold);
+            letter-spacing: 5px;
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            margin-bottom: 30px;
+        }
+
+        .hero h1 i {
+            font-weight: 400;
+            color: var(--gold);
+        }
+
+        .explore-btn {
+            border: 1px solid var(--gold);
+            padding: 15px 40px;
+            color: var(--text-light);
+            text-decoration: none;
+            letter-spacing: 2px;
+            transition: 0.4s;
+        }
+
+        .explore-btn:hover {
+            background: var(--gold);
+            color: var(--text-dark);
+        }
+
+        /* Visit The Bar Section */
+        .visit-section {
+            background-color: var(--cream-bg);
+            color: var(--text-dark);
+            padding: 100px 5%;
+            text-align: center;
+        }
+
+        .visit-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 40px;
+        }
+
+        .info-block {
+            margin-bottom: 50px;
+        }
+
+        .info-block h4 {
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            color: var(--gold);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .info-block p {
+            font-size: 0.9rem;
+            font-weight: 400;
+        }
+
+        .bar-image-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            padding: 20px;
+        }
+
+        .bar-image-container img {
+            width: 100%;
+            display: block;
+            box-shadow: 20px 20px 0px var(--gold); /* The gold offset shadow from your screen */
+        }
+
+        /* Sanctuary Section */
+        .sanctuary {
+            background: var(--dark-bg);
+            padding: 100px 5%;
+            text-align: center;
+        }
+
+        .sanctuary-card {
+            border: 1px solid #222;
+            padding: 80px 40px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .sanctuary-card span {
+            color: var(--gold);
+            letter-spacing: 4px;
+            font-size: 0.8rem;
+        }
+
+        .sanctuary-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin: 20px 0;
+        }
+
+        .sanctuary-card p {
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .map-link {
+            color: var(--gold);
+            text-decoration: none;
+            border-bottom: 1px solid var(--gold);
+            padding-bottom: 5px;
+            font-size: 0.8rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 50px;
+            text-align: center;
+            border-top: 1px solid #111;
+        }
+
+        .socials {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .socials a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 3rem; }
+            .visit-section h2 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">HAVEN<span>.</span></div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Location</a>
+            <a href="#" class="reserve-btn">Reserve</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <span>SINCE 2026</span>
+        <h1>Crafting <i>Coffee</i> <br> Into Pure Art</h1>
+        <a href="#" class="explore-btn">Explore Menu</a>
+    </section>
+
+    <section class="visit-section">
+        <h2>Visit <br> The Bar.</h2>
+        
+        <div class="info-block">
+            <h4>ADDRESS</h4>
+            <p>G/F Brew Building, Antipolo St. Rizal</p>
+        </div>
+
+        <div class="info-block">
+            <h4>SCHEDULE</h4>
+            <p>Mon - Sun | 07:00 AM - 10:00 PM</p>
+        </div>
+
+        <div class="info-block">
+            <h4>CONTACT</h4>
+            <p>hello@havenbrew.co</p>
+        </div>
+
+        <div class="bar-image-container">
+          <a href="https://ibb.co/BKsmWpZR"><img src="https://i.ibb.co/zHf19MRw/image-46.jpg" alt="image-46" border="0"></a>
+        </div>
+    </section>
+
+    <section class="sanctuary">
+        <div class="sanctuary-card">
+            <span>FIND US</span>
+            <h3>Our <br> Sanctuary</h3>
+            <p>Nestled in the quiet corner of Antipolo, our bar offers a panoramic view of the city while you enjoy your brew.</p>
+            <a href="#" class="map-link">Open in Google Maps ↗</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="socials">
+            <a href="#">INSTAGRAM</a>
+            <a href="#">TIKTOK</a>
+            <a href="#">SPOTIFY</a>
+        </div>
+        <p style="font-size: 0.6rem; opacity: 0.4; letter-spacing: 2px;">© 2026 HAVEN BREW CO. | Hand-coded by Nicole</p>
+    </footer>
+
+</body>
+</html>
